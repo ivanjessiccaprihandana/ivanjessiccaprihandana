@@ -69,7 +69,7 @@
 
 <p align="center">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ivanjessiccaprihandana/ivanjessiccaprihandana/output/snake-dark.svg">
-<img src="https://raw.githubusercontent.com/ivanjessiccaprihandana/ivanjessiccaprihandana/output/snake.svg" alt="Animated snake eating my GitHub contribution graph">
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ivanjessiccaprihandana/ivanjessiccaprihandana/output/forest-dark.svg">
+<img src="https://raw.githubusercontent.com/ivanjessiccaprihandana/ivanjessiccaprihandana/output/forest.svg" alt="My GitHub contributions of the last year, growing as an animated forest">
 </picture>
 </p>

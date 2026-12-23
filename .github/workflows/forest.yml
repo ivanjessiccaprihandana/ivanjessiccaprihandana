@@ -1,0 +1,29 @@
+name: Contribution forest
+
+on:
+  schedule:
+    - cron: "17 17 * * *" # every day at 00:17 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Draw the forest
+        run: python3 forest.py "$GITHUB_REPOSITORY_OWNER" dist
+
+      # One fresh commit on its own branch, so main keeps a clean history.
+      - name: Publish to the output branch
+        run: |
+          cd dist
+          git init -q -b output
+          git add forest.svg forest-dark.svg
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Update contribution forest"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
