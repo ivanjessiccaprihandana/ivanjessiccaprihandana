@@ -64,3 +64,12 @@
 <img src="icons/vitest.svg" alt="Vitest" width="84" height="72">
 <img src="icons/playwright.svg" alt="Playwright" width="84" height="72">
 </p>
+
+<h2 align="center">Contributions</h2>
+
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ivanjessiccaprihandana/ivanjessiccaprihandana/output/snake-dark.svg">
+<img src="https://raw.githubusercontent.com/ivanjessiccaprihandana/ivanjessiccaprihandana/output/snake.svg" alt="Animated snake eating my GitHub contribution graph">
+</picture>
+</p>
