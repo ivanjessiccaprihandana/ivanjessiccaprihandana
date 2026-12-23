@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 64" width="740" height="64" role="img" aria-label="Ivan Dhany Jessicca Prihandana">
+  <style>
+    text { font: 700 40px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; }
+    .reveal, .caret { animation: 9s infinite; }
+    .reveal { animation-name: type; }
+    .caret { animation-name: move; }
+    .blink { animation: blink 1s step-end infinite; }
+    /* 30 steps, one per character. */
+    @keyframes type {
+      0%, 100% { transform: scaleX(0); animation-timing-function: steps(30); }
+      30% { transform: scaleX(1); }
+      85% { transform: scaleX(1); animation-timing-function: steps(30); }
+      97% { transform: scaleX(0); }
+    }
+    @keyframes move {
+      0%, 100% { transform: translateX(0); animation-timing-function: steps(30); }
+      30% { transform: translateX(720px); }
+      85% { transform: translateX(720px); animation-timing-function: steps(30); }
+      97% { transform: translateX(0); }
+    }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .caret, .blink { animation: none; }
+      .caret { display: none; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" x2="720">
+      <stop offset="0" stop-color="#2f81f7"/>
+      <stop offset="1" stop-color="#a371f7"/>
+    </linearGradient>
+    <clipPath id="c"><rect class="reveal" width="720" height="64"/></clipPath>
+  </defs>
+  <text x="0" y="45" textLength="720" fill="url(#g)" clip-path="url(#c)">Ivan Dhany Jessicca Prihandana</text>
+  <g class="caret"><rect class="blink" x="4" y="12" width="4" height="42" fill="#2f81f7"/></g>
+</svg>
